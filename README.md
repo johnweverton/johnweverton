@@ -10,7 +10,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Fortaleza,_CE-0B2530?style=for-the-badge&logo=googlemaps&logoColor=F5A524"/>
   <img src="https://img.shields.io/badge/Administração_UFC%2FFEAAC-1E5A66?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Dev_%26_IA_·_Carmem_Cavalcante-F5A524?style=for-the-badge&labelColor=0B2530"/>
+  <img src="https://img.shields.io/badge/Dev_%26_AI Developer_-F5A524?style=for-the-badge&labelColor=0B2530"/>
 </p>
 
 ## 🧭 De onde vem o que eu construo
